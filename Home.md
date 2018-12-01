@@ -1,2 +1,5 @@
-# Welcome to the phphtml wiki!
-
+```php
+foreach($ret as $k=>$v) {
+    echo $k . "->" . $v;
+}
+```
